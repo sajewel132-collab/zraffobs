@@ -1,0 +1,6 @@
+{
+  "name": "Football Tournament Manager",
+  "description": "A professional sports broadcast dashboard and tournament control panel featuring team management, group fixtures, standings, knockout generator, and live OBS integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
